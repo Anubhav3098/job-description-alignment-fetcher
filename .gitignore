@@ -1,0 +1,12 @@
+# Environment and secrets
+.env
+
+# Python virtual env / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS/editor noise
+.DS_Store

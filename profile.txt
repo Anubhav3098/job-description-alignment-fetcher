@@ -1,0 +1,9 @@
+Role: Senior Full-Stack, Backend, Cloud & AI Engineer (~5.5+ years)
+Core Stack: Java, Spring Boot, ReactJS, Node.js, SQL, AWS, Docker, Python, MCP, Agentforce
+Target Modes: Remote/WFH (India or EOR/global) and Visa-Sponsored Relocation (Netherlands, Singapore, GCC/UAE)
+
+Verified Highlights:
+- Salesforce: Built MCP tools cutting template/onboarding setup from 15 days to <1 hour; shipped a self-recovering Agentforce AI agent replacing multi-step UI flows; worked on unified ERD designs for Meta, TikTok, and LinkedIn integrations.
+- Expedia Group: Automated AWS ASG instance refreshes (hours to minutes); Datadog dashboard improvements driving ~$12,000/year in projected savings; proposed Aurora Serverless V2.
+- Adobe: Contributed to two enterprise finance platforms (Java, Spring Boot, ReactJS, SQL) with 50-80% efficiency gains; multi-stage Dockerfile cut image size by 66% and build times by 83%.
+- Recognition: Multiple Adobe awards, Globalization Innovationathon 4th place, CodeChef Long Challenge rank 297.
